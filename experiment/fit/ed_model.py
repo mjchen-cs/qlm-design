@@ -16,7 +16,7 @@ for j, key in enumerate(['calib', 'fit']):
             a.errorbar(p, d, yerr=e, fmt=MK[l], color=COL[kind], mfc=COL[kind] if code != 'dz100' else 'white', ms=4, elinewidth=0.7, mew=0.8)
     a.plot([1e-3, 1.2], [1e-3, 1.2], ':', color='#888'); a.set_xscale('log'); a.set_yscale('log'); a.set_xlim(2e-3, 1.2); a.set_ylim(2e-3, 1.2)
     a.set_xlabel('predicted letter factor'); a.set_ylabel('measured letter factor')
-    a.set_title(['a  calibration only (no fit)', 'b  two-parameter model (fit to native points)'][j], loc='left', fontsize=8)
+    a.set_title(['$\\mathbf{a}$  calibration only (no fit)', '$\\mathbf{b}$  two-parameter model (fit to native points)'][j], loc='left', fontsize=8)
 from matplotlib.lines import Line2D
 H = [Line2D([], [], color=c, marker='o', ls='', label=n) for n, c in (('Bell pair', '#7a7a7a'), ('CSS', '#257de0'), ('XZZX', '#f47230'))] + \
     [Line2D([], [], color='#555', marker=MK[l], ls='', label=f'$G_{l}$') for l in 'XYZ'] + [Line2D([], [], color='#555', marker='o', mfc='white', ls='', label='native (fit points)')]

@@ -33,10 +33,10 @@ take paths relative to `experiment/` and are run from there.
 |---|---|---|
 | `theory/` | exact evaluation of random and structured codes, rate windows of the achievability theorems (`biased_window.py`), finite-size/REM model, scans under biased noise | Fig. 1 (`fig1_theory.py`), Extended Data Fig. 3 (`fig_theory.py`), Supplementary Fig. S1 (`fig_bias.py`), Supplementary Tables S1, S3 |
 | `benchmark/` | timing of brute force, joint WHT, stabilizer-group WHT and Monte Carlo; sampling baseline | Fig. 2 (`fig_bench.py`) |
-| `certify/` | variational bounds, genie bounds, Monte Carlo for bivariate-bicycle codes, single-qubit Clifford layers | Fig. 3 (`fig_qldpc.py`), Supplementary Section S3 |
+| `certify/` | variational bounds, genie bounds, Monte Carlo for bivariate-bicycle codes, single-qubit Clifford layers, β scan | Fig. 3 (`fig_qldpc2.py`), Supplementary Section S3; β scan: `scan_gross2.py`, `fig_qldpc.py` |
 | `xzzx/` | CSS vs XZZX surface-code learning thresholds | Fig. 1c |
 | `design/`, `item1/`, `depth2d/` | block-length and encoding-depth design rules; calibration data of the benchmarked processors (`design/*_calib_data`) | Supplementary Table S2 |
-| `hardware_map/`, `hwgross/` | processor benchmark, circuit-level validation, $T_2$ sensitivity, calibration-vs-measurement checks | Fig. 4 (`fig_hw.py`), Extended Data Fig. 1 (`fig_circuit.py`), Supplementary Table S4 |
+| `hardware_map/`, `hwgross/` | processor benchmark (`devices_all.py`; Google Willow from published values: `willow.py`), circuit-level validation, $T_2$ sensitivity, calibration-vs-measurement checks | Fig. 4 (`fig_hw.py`), Extended Data Fig. 1 (`fig_circuit.py`), Supplementary Section S4, Table S4 |
 | `ncconj/` | numerical tests of the additivity conjecture | Supplementary Section S6 |
 | `experiment/` | hardware experiment (see below) | Figs. 5, 6, Extended Data Fig. 2, Supplementary Section S5 |
 
@@ -52,7 +52,7 @@ take paths relative to `experiment/` and are run from there.
 * `fit/` — circuit-level noise model (`fitmodel.py`), two-parameter fit to the native runs (`dofit.py`), predictions
   (`predict_all.py`), Fig. 5 (`fig_expt.py`) and Extended Data Fig. 2 (`ed_model.py`).
 * `design/` — exact circuit-level evaluator (`exactsim.py`: back-propagation of every noise location and XOR-convolution
-  by a Walsh–Hadamard transform), layer search (`search.py`, `run_search.py`) and Fig. 6 (`fig_design.py`).
+  by a Walsh–Hadamard transform), layer search (`search.py`, `run_search.py`), ablation of the gain (`ablation.py`, Supplementary Table S6) and Fig. 6 (`fig_design.py`).
 
 To reproduce the analysis, download the data package and unzip its `wukong/` folder into `experiment/data/`, then
 
@@ -63,12 +63,12 @@ To reproduce the analysis, download the data package and unzip its `wukong/` fol
     cd ..
     python experiment/fit/dofit.py          # two-parameter fit (uses experiment/fit/analysis_full.json, a copy of the main-run analysis)
     python experiment/fit/predict_all.py ; python experiment/fit/fig_expt.py ; python experiment/fit/ed_model.py
-    python experiment/design/run_search.py ; python experiment/design/fig_design.py
+    python experiment/design/run_search.py ; python experiment/design/ablation.py ; python experiment/design/fig_design.py
 
 ## Data
 
-Raw counts, calibration snapshots and all numerical results are available as a separate data package
-(link withheld for double-blind review).
+Raw counts, calibration snapshots and all numerical results are available as a separate data package:
+https://figshare.com/s/6d55ded458cbdb5f0fce (private link for peer review).
 
 ## Licence
 
