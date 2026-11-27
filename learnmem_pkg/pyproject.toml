@@ -1,0 +1,14 @@
+[project]
+name = "learnmem"
+version = "0.2.0"
+description = "Learning-memory calculator. Exact evaluation of coded quantum memories for learning Pauli channels: letter factors, thresholds, circuit-level noise, hardware maps"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "scipy", "stim>=1.12", "matplotlib"]
+[project.optional-dependencies]
+mc = ["numba>=0.58"]
+test = ["pytest"]
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["learnmem"]

@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.11
+stim>=1.12
+matplotlib>=3.8
+networkx>=3.0
+numba>=0.58        # Monte Carlo bounds (certify/, learnmem.mc)
+pytest             # tests
+# pyqpanda3        # only to submit circuits to the Origin Quantum cloud (experiment/expt_run.py --mode origin)

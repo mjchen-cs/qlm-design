@@ -1,0 +1,1915 @@
+{
+  "mapping": {
+    "0": "Q0103",
+    "1": "Q0109",
+    "2": "Q0110",
+    "3": "Q0111",
+    "4": "Q0112",
+    "5": "Q0113",
+    "6": "Q0201",
+    "7": "Q0202",
+    "8": "Q0203",
+    "9": "Q0204",
+    "10": "Q0205",
+    "11": "Q0206",
+    "12": "Q0207",
+    "13": "Q0208",
+    "14": "Q0209",
+    "15": "Q0210",
+    "16": "Q0211",
+    "17": "Q0212",
+    "18": "Q0213",
+    "19": "Q0301",
+    "20": "Q0302",
+    "21": "Q0303",
+    "22": "Q0304",
+    "23": "Q0305",
+    "24": "Q0306",
+    "25": "Q0307",
+    "26": "Q0308",
+    "27": "Q0309",
+    "28": "Q0311",
+    "29": "Q0312",
+    "30": "Q0313",
+    "31": "Q0401",
+    "32": "Q0402",
+    "33": "Q0403",
+    "34": "Q0404",
+    "35": "Q0405",
+    "36": "Q0406",
+    "37": "Q0407",
+    "38": "Q0408",
+    "39": "Q0409",
+    "40": "Q0410",
+    "41": "Q0411",
+    "42": "Q0412",
+    "43": "Q0413",
+    "44": "Q0501",
+    "45": "Q0502",
+    "46": "Q0504",
+    "47": "Q0505",
+    "48": "Q0506",
+    "49": "Q0507",
+    "50": "Q0508",
+    "51": "Q0509",
+    "52": "Q0510",
+    "53": "Q0511",
+    "54": "Q0512",
+    "55": "Q0513",
+    "56": "Q0602",
+    "57": "Q0603",
+    "58": "Q0604",
+    "59": "Q0605",
+    "60": "Q0606",
+    "61": "Q0607",
+    "62": "Q0610",
+    "63": "Q0611",
+    "64": "Q0612",
+    "65": "Q0613",
+    "66": "Q0705",
+    "67": "Q0706",
+    "68": "Q0707",
+    "69": "Q0708",
+    "70": "Q0709",
+    "71": "Q0710",
+    "72": "Q0711",
+    "73": "Q0712",
+    "74": "Q0801",
+    "75": "Q0804",
+    "76": "Q0805",
+    "77": "Q0806",
+    "78": "Q0807",
+    "79": "Q0809",
+    "80": "Q0810",
+    "81": "Q0811",
+    "82": "Q0812",
+    "83": "Q0901",
+    "84": "Q0902",
+    "85": "Q0903",
+    "86": "Q0904",
+    "87": "Q0905",
+    "88": "Q0906",
+    "89": "Q0907",
+    "90": "Q0908",
+    "91": "Q0909",
+    "92": "Q1001",
+    "93": "Q1002",
+    "94": "Q1003",
+    "95": "Q1004",
+    "96": "Q1005",
+    "97": "Q1007",
+    "98": "Q1008",
+    "99": "Q1009",
+    "100": "Q1010",
+    "101": "Q1011"
+  },
+  "topology_diagram": "Figure(1400x1400)",
+  "full_info": {
+    "all_qubits_info": null,
+    "all_topological_structure": null,
+    "basis_gates": "['cz', 'rx', 'ry', 'rz', 'h']",
+    "calibration_id": 259,
+    "calibration_time": "2023-11-24 12:37:58",
+    "coupler": null,
+    "int_to_qubit": {
+      "0": "Q0101",
+      "1": "Q0102",
+      "2": "Q0103",
+      "3": "Q0104",
+      "4": "Q0105",
+      "5": "Q0106",
+      "6": "Q0107",
+      "7": "Q0108",
+      "8": "Q0109",
+      "9": "Q0110",
+      "10": "Q0111",
+      "11": "Q0112",
+      "12": "Q0113",
+      "13": "Q0201",
+      "14": "Q0202",
+      "15": "Q0203",
+      "16": "Q0204",
+      "17": "Q0205",
+      "18": "Q0206",
+      "19": "Q0207",
+      "20": "Q0208",
+      "21": "Q0209",
+      "22": "Q0210",
+      "23": "Q0211",
+      "24": "Q0212",
+      "25": "Q0213",
+      "26": "Q0301",
+      "27": "Q0302",
+      "28": "Q0303",
+      "29": "Q0304",
+      "30": "Q0305",
+      "31": "Q0306",
+      "32": "Q0307",
+      "33": "Q0308",
+      "34": "Q0309",
+      "35": "Q0310",
+      "36": "Q0311",
+      "37": "Q0312",
+      "38": "Q0313",
+      "39": "Q0401",
+      "40": "Q0402",
+      "41": "Q0403",
+      "42": "Q0404",
+      "43": "Q0405",
+      "44": "Q0406",
+      "45": "Q0407",
+      "46": "Q0408",
+      "47": "Q0409",
+      "48": "Q0410",
+      "49": "Q0411",
+      "50": "Q0412",
+      "51": "Q0413",
+      "52": "Q0501",
+      "53": "Q0502",
+      "54": "Q0503",
+      "55": "Q0504",
+      "56": "Q0505",
+      "57": "Q0506",
+      "58": "Q0507",
+      "59": "Q0508",
+      "60": "Q0509",
+      "61": "Q0510",
+      "62": "Q0511",
+      "63": "Q0512",
+      "64": "Q0513",
+      "65": "Q0601",
+      "66": "Q0602",
+      "67": "Q0603",
+      "68": "Q0604",
+      "69": "Q0605",
+      "70": "Q0606",
+      "71": "Q0607",
+      "72": "Q0608",
+      "73": "Q0609",
+      "74": "Q0610",
+      "75": "Q0611",
+      "76": "Q0612",
+      "77": "Q0613",
+      "78": "Q0701",
+      "79": "Q0702",
+      "80": "Q0703",
+      "81": "Q0704",
+      "82": "Q0705",
+      "83": "Q0706",
+      "84": "Q0707",
+      "85": "Q0708",
+      "86": "Q0709",
+      "87": "Q0710",
+      "88": "Q0711",
+      "89": "Q0712",
+      "90": "Q0713",
+      "91": "Q0801",
+      "92": "Q0802",
+      "93": "Q0803",
+      "94": "Q0804",
+      "95": "Q0805",
+      "96": "Q0806",
+      "97": "Q0807",
+      "98": "Q0808",
+      "99": "Q0809",
+      "100": "Q0810",
+      "101": "Q0811",
+      "102": "Q0812",
+      "103": "Q0813",
+      "104": "Q0901",
+      "105": "Q0902",
+      "106": "Q0903",
+      "107": "Q0904",
+      "108": "Q0905",
+      "109": "Q0906",
+      "110": "Q0907",
+      "111": "Q0908",
+      "112": "Q0909",
+      "113": "Q0910",
+      "114": "Q0911",
+      "115": "Q0912",
+      "116": "Q0913",
+      "117": "Q1001",
+      "118": "Q1002",
+      "119": "Q1003",
+      "120": "Q1004",
+      "121": "Q1005",
+      "122": "Q1006",
+      "123": "Q1007",
+      "124": "Q1008",
+      "125": "Q1009",
+      "126": "Q1010",
+      "127": "Q1011",
+      "128": "Q1012",
+      "129": "Q1013"
+    },
+    "priority_qubits": null,
+    "qubits_info": {
+      "Q0103": {
+        "T1": 95.0,
+        "qubit_frequency": 4.377,
+        "readout_frequency": 6.884,
+        "single_qubit_gate_duration": 62
+      },
+      "Q0109": {
+        "T1": 138.6,
+        "qubit_frequency": 4.272,
+        "readout_frequency": 6.994,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0110": {
+        "T1": 124.2,
+        "qubit_frequency": 3.96,
+        "readout_frequency": 6.731,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0111": {
+        "T1": 119.7,
+        "qubit_frequency": 4.352,
+        "readout_frequency": 7.029,
+        "single_qubit_gate_duration": 62
+      },
+      "Q0112": {
+        "T1": 74.0,
+        "qubit_frequency": 4.065,
+        "readout_frequency": 6.766,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0113": {
+        "T1": 114.2,
+        "qubit_frequency": 4.515,
+        "readout_frequency": 7.058,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0201": {
+        "T1": 117.9,
+        "qubit_frequency": 4.116,
+        "readout_frequency": 6.527,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0202": {
+        "T1": 108.7,
+        "qubit_frequency": 4.379,
+        "readout_frequency": 6.832,
+        "single_qubit_gate_duration": 82
+      },
+      "Q0203": {
+        "T1": 103.4,
+        "qubit_frequency": 4.014,
+        "readout_frequency": 6.573,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0204": {
+        "T1": 97.7,
+        "qubit_frequency": 4.287,
+        "readout_frequency": 6.877,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0205": {
+        "T1": 76.6,
+        "qubit_frequency": 3.978,
+        "readout_frequency": 6.614,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0206": {
+        "T1": 56.2,
+        "qubit_frequency": 4.314,
+        "readout_frequency": 6.919,
+        "single_qubit_gate_duration": 62
+      },
+      "Q0207": {
+        "T1": 17.7,
+        "qubit_frequency": 4.008,
+        "readout_frequency": 6.655,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0208": {
+        "T1": 106.1,
+        "qubit_frequency": 4.289,
+        "readout_frequency": 6.953,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0209": {
+        "T1": 117.4,
+        "qubit_frequency": 3.868,
+        "readout_frequency": 6.685,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0210": {
+        "T1": 98.6,
+        "qubit_frequency": 4.314,
+        "readout_frequency": 6.981,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0211": {
+        "T1": 91.7,
+        "qubit_frequency": 4.083,
+        "readout_frequency": 6.713,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0212": {
+        "T1": 81.3,
+        "qubit_frequency": 4.371,
+        "readout_frequency": 7.013,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0213": {
+        "T1": 65.9,
+        "qubit_frequency": 4.109,
+        "readout_frequency": 6.749,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0301": {
+        "T1": 78.7,
+        "qubit_frequency": 4.361,
+        "readout_frequency": 6.838,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0302": {
+        "T1": 121.4,
+        "qubit_frequency": 4.034,
+        "readout_frequency": 6.582,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0303": {
+        "T1": 94.4,
+        "qubit_frequency": 4.263,
+        "readout_frequency": 6.885,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0304": {
+        "T1": 107.8,
+        "qubit_frequency": 3.997,
+        "readout_frequency": 6.626,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0305": {
+        "T1": 95.4,
+        "qubit_frequency": 4.317,
+        "readout_frequency": 6.924,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0306": {
+        "T1": 93.2,
+        "qubit_frequency": 4.061,
+        "readout_frequency": 6.665,
+        "single_qubit_gate_duration": 72
+      },
+      "Q0307": {
+        "T1": 76.0,
+        "qubit_frequency": 4.314,
+        "readout_frequency": 6.964,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0308": {
+        "T1": 98.5,
+        "qubit_frequency": 4.013,
+        "readout_frequency": 6.701,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0309": {
+        "T1": 114.3,
+        "qubit_frequency": 4.223,
+        "readout_frequency": 6.994,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0311": {
+        "T1": 82.2,
+        "qubit_frequency": 4.281,
+        "readout_frequency": 7.021,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0312": {
+        "T1": 130.1,
+        "qubit_frequency": 4.008,
+        "readout_frequency": 6.76,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0313": {
+        "T1": 105.3,
+        "qubit_frequency": 4.315,
+        "readout_frequency": 7.056,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0401": {
+        "T1": 109.1,
+        "qubit_frequency": 4.109,
+        "readout_frequency": 6.527,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0402": {
+        "T1": 98.5,
+        "qubit_frequency": 4.292,
+        "readout_frequency": 6.833,
+        "single_qubit_gate_duration": 54
+      },
+      "Q0403": {
+        "T1": 114.2,
+        "qubit_frequency": 3.96,
+        "readout_frequency": 6.572,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0404": {
+        "T1": 80.7,
+        "qubit_frequency": 4.291,
+        "readout_frequency": 6.875,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0405": {
+        "T1": 181.6,
+        "qubit_frequency": 3.965,
+        "readout_frequency": 6.611,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0406": {
+        "T1": 126.7,
+        "qubit_frequency": 4.244,
+        "readout_frequency": 6.913,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0407": {
+        "T1": 134.5,
+        "qubit_frequency": 4.044,
+        "readout_frequency": 6.65,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0408": {
+        "T1": 35.1,
+        "qubit_frequency": 4.302,
+        "readout_frequency": 6.948,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0409": {
+        "T1": 115.1,
+        "qubit_frequency": 3.969,
+        "readout_frequency": 6.684,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0410": {
+        "T1": 101.0,
+        "qubit_frequency": 4.34,
+        "readout_frequency": 6.98,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0411": {
+        "T1": 90.1,
+        "qubit_frequency": 4.005,
+        "readout_frequency": 6.71,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0412": {
+        "T1": 116.5,
+        "qubit_frequency": 4.35,
+        "readout_frequency": 7.008,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0413": {
+        "T1": 105.9,
+        "qubit_frequency": 4.039,
+        "readout_frequency": 6.745,
+        "single_qubit_gate_duration": 70
+      },
+      "Q0501": {
+        "T1": 134.0,
+        "qubit_frequency": 4.362,
+        "readout_frequency": 6.838,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0502": {
+        "T1": 114.6,
+        "qubit_frequency": 4.044,
+        "readout_frequency": 6.581,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0504": {
+        "T1": 127.4,
+        "qubit_frequency": 4.052,
+        "readout_frequency": 6.623,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0505": {
+        "T1": 86.7,
+        "qubit_frequency": 4.259,
+        "readout_frequency": 6.92,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0506": {
+        "T1": 116.0,
+        "qubit_frequency": 3.996,
+        "readout_frequency": 6.662,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0507": {
+        "T1": 51.7,
+        "qubit_frequency": 4.304,
+        "readout_frequency": 6.961,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0508": {
+        "T1": 59.1,
+        "qubit_frequency": 4.068,
+        "readout_frequency": 6.698,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0509": {
+        "T1": 58.3,
+        "qubit_frequency": 4.306,
+        "readout_frequency": 6.992,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0510": {
+        "T1": 124.9,
+        "qubit_frequency": 3.917,
+        "readout_frequency": 6.73,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0511": {
+        "T1": 34.5,
+        "qubit_frequency": 4.329,
+        "readout_frequency": 7.023,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0512": {
+        "T1": 108.8,
+        "qubit_frequency": 3.988,
+        "readout_frequency": 6.759,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0513": {
+        "T1": 66.4,
+        "qubit_frequency": 4.323,
+        "readout_frequency": 7.053,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0602": {
+        "T1": 126.7,
+        "qubit_frequency": 4.313,
+        "readout_frequency": 6.831,
+        "single_qubit_gate_duration": 72
+      },
+      "Q0603": {
+        "T1": 136,
+        "qubit_frequency": 3.891,
+        "readout_frequency": 6.57,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0604": {
+        "T1": 95.6,
+        "qubit_frequency": 4.323,
+        "readout_frequency": 6.873,
+        "single_qubit_gate_duration": 82
+      },
+      "Q0605": {
+        "T1": 116.7,
+        "qubit_frequency": 4.036,
+        "readout_frequency": 6.61,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0606": {
+        "T1": 92.9,
+        "qubit_frequency": 4.322,
+        "readout_frequency": 6.913,
+        "single_qubit_gate_duration": 62
+      },
+      "Q0607": {
+        "T1": 87.6,
+        "qubit_frequency": 4.082,
+        "readout_frequency": 6.649,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0610": {
+        "T1": 32.6,
+        "qubit_frequency": 4.377,
+        "readout_frequency": 6.979,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0611": {
+        "T1": 109.0,
+        "qubit_frequency": 4.002,
+        "readout_frequency": 6.715,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0612": {
+        "T1": 65.1,
+        "qubit_frequency": 4.35,
+        "readout_frequency": 7.01,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0613": {
+        "T1": 105.9,
+        "qubit_frequency": 4.057,
+        "readout_frequency": 6.748,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0705": {
+        "T1": 54.5,
+        "qubit_frequency": 4.299,
+        "readout_frequency": 6.921,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0706": {
+        "T1": 81.3,
+        "qubit_frequency": 4.011,
+        "readout_frequency": 6.661,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0707": {
+        "T1": 106.9,
+        "qubit_frequency": 4.269,
+        "readout_frequency": 6.961,
+        "single_qubit_gate_duration": 72
+      },
+      "Q0708": {
+        "T1": 78.1,
+        "qubit_frequency": 4.121,
+        "readout_frequency": 6.697,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0709": {
+        "T1": 103.5,
+        "qubit_frequency": 4.36,
+        "readout_frequency": 6.99,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0710": {
+        "T1": 128.1,
+        "qubit_frequency": 4.078,
+        "readout_frequency": 6.728,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0711": {
+        "T1": 67.4,
+        "qubit_frequency": 4.296,
+        "readout_frequency": 7.024,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0712": {
+        "T1": 86.9,
+        "qubit_frequency": 4.064,
+        "readout_frequency": 6.762,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0801": {
+        "T1": 74.2,
+        "qubit_frequency": 4.023,
+        "readout_frequency": 6.522,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0804": {
+        "T1": 77.9,
+        "qubit_frequency": 4.321,
+        "readout_frequency": 6.871,
+        "single_qubit_gate_duration": 62
+      },
+      "Q0805": {
+        "T1": 113.8,
+        "qubit_frequency": 3.974,
+        "readout_frequency": 6.61,
+        "single_qubit_gate_duration": 50
+      },
+      "Q0806": {
+        "T1": 72.1,
+        "qubit_frequency": 4.251,
+        "readout_frequency": 6.913,
+        "single_qubit_gate_duration": 50
+      },
+      "Q0807": {
+        "T1": 106.8,
+        "qubit_frequency": 4.035,
+        "readout_frequency": 6.649,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0809": {
+        "T1": 124.6,
+        "qubit_frequency": 4.123,
+        "readout_frequency": 6.68,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0810": {
+        "T1": 75.7,
+        "qubit_frequency": 4.334,
+        "readout_frequency": 6.979,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0811": {
+        "T1": 84.7,
+        "qubit_frequency": 4.035,
+        "readout_frequency": 6.714,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0812": {
+        "T1": 68.6,
+        "qubit_frequency": 4.321,
+        "readout_frequency": 7.012,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0901": {
+        "T1": 106.3,
+        "qubit_frequency": 4.316,
+        "readout_frequency": 6.833,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0902": {
+        "T1": 119.1,
+        "qubit_frequency": 3.988,
+        "readout_frequency": 6.579,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0903": {
+        "T1": 105.9,
+        "qubit_frequency": 4.337,
+        "readout_frequency": 6.882,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0904": {
+        "T1": 138.3,
+        "qubit_frequency": 4.045,
+        "readout_frequency": 6.62,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0905": {
+        "T1": 140.9,
+        "qubit_frequency": 4.291,
+        "readout_frequency": 6.921,
+        "single_qubit_gate_duration": 72
+      },
+      "Q0906": {
+        "T1": 159.2,
+        "qubit_frequency": 3.968,
+        "readout_frequency": 6.661,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0907": {
+        "T1": 112.7,
+        "qubit_frequency": 4.346,
+        "readout_frequency": 6.962,
+        "single_qubit_gate_duration": 72
+      },
+      "Q0908": {
+        "T1": 139.9,
+        "qubit_frequency": 3.882,
+        "readout_frequency": 6.698,
+        "single_qubit_gate_duration": 52
+      },
+      "Q0909": {
+        "T1": 112.7,
+        "qubit_frequency": 4.228,
+        "readout_frequency": 6.991,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1001": {
+        "T1": 134.7,
+        "qubit_frequency": 4.101,
+        "readout_frequency": 6.522,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1002": {
+        "T1": 107.8,
+        "qubit_frequency": 4.388,
+        "readout_frequency": 6.829,
+        "single_qubit_gate_duration": 62
+      },
+      "Q1003": {
+        "T1": 116.4,
+        "qubit_frequency": 3.939,
+        "readout_frequency": 6.568,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1004": {
+        "T1": 88.3,
+        "qubit_frequency": 4.342,
+        "readout_frequency": 6.871,
+        "single_qubit_gate_duration": 102
+      },
+      "Q1005": {
+        "T1": 141.7,
+        "qubit_frequency": 4.01,
+        "readout_frequency": 6.608,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1007": {
+        "T1": 126.4,
+        "qubit_frequency": 3.926,
+        "readout_frequency": 6.649,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1008": {
+        "T1": 122.0,
+        "qubit_frequency": 4.085,
+        "readout_frequency": 6.947,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1009": {
+        "T1": 101.8,
+        "qubit_frequency": 4.026,
+        "readout_frequency": 6.681,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1010": {
+        "T1": 67.2,
+        "qubit_frequency": 4.311,
+        "readout_frequency": 6.98,
+        "single_qubit_gate_duration": 52
+      },
+      "Q1011": {
+        "T1": 98.7,
+        "qubit_frequency": 3.996,
+        "readout_frequency": 6.714,
+        "single_qubit_gate_duration": 52
+      }
+    },
+    "system_id": 3,
+    "topological_structure": {
+      "Q0103_Q0203": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0109_Q0110": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0110_Q0109": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0110_Q0111": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0111_Q0110": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0111_Q0112": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0111_Q0211": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0112_Q0111": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0112_Q0113": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0113_Q0112": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0201_Q0202": {
+        "CZ": {
+          "fidelity": 0.975
+        }
+      },
+      "Q0201_Q0301": {
+        "CZ": {
+          "fidelity": 0.996
+        }
+      },
+      "Q0202_Q0201": {
+        "CZ": {
+          "fidelity": 0.975
+        }
+      },
+      "Q0202_Q0203": {
+        "CZ": {
+          "fidelity": 0.96
+        }
+      },
+      "Q0203_Q0103": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0203_Q0202": {
+        "CZ": {
+          "fidelity": 0.96
+        }
+      },
+      "Q0203_Q0204": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0204_Q0203": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0204_Q0205": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0205_Q0204": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0205_Q0206": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0205_Q0305": {
+        "CZ": {
+          "fidelity": 0.979
+        }
+      },
+      "Q0206_Q0205": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0206_Q0207": {
+        "CZ": {
+          "fidelity": 0.973
+        }
+      },
+      "Q0207_Q0206": {
+        "CZ": {
+          "fidelity": 0.973
+        }
+      },
+      "Q0207_Q0208": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0208_Q0207": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0208_Q0209": {
+        "CZ": {
+          "fidelity": 0.9903
+        }
+      },
+      "Q0209_Q0208": {
+        "CZ": {
+          "fidelity": 0.9903
+        }
+      },
+      "Q0209_Q0309": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0210_Q0211": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0211_Q0111": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0211_Q0210": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0211_Q0212": {
+        "CZ": {
+          "fidelity": 0.974
+        }
+      },
+      "Q0212_Q0211": {
+        "CZ": {
+          "fidelity": 0.974
+        }
+      },
+      "Q0212_Q0213": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0213_Q0212": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0213_Q0313": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0301_Q0201": {
+        "CZ": {
+          "fidelity": 0.996
+        }
+      },
+      "Q0301_Q0302": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0302_Q0301": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0302_Q0303": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0303_Q0302": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0303_Q0304": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0303_Q0403": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0304_Q0303": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0304_Q0305": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0305_Q0205": {
+        "CZ": {
+          "fidelity": 0.979
+        }
+      },
+      "Q0305_Q0304": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0305_Q0306": {
+        "CZ": {
+          "fidelity": 0.97
+        }
+      },
+      "Q0306_Q0305": {
+        "CZ": {
+          "fidelity": 0.97
+        }
+      },
+      "Q0306_Q0307": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0307_Q0306": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0307_Q0308": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0307_Q0407": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0308_Q0307": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0308_Q0309": {
+        "CZ": {
+          "fidelity": 0.973
+        }
+      },
+      "Q0309_Q0209": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0309_Q0308": {
+        "CZ": {
+          "fidelity": 0.973
+        }
+      },
+      "Q0311_Q0312": {
+        "CZ": {
+          "fidelity": 0.973
+        }
+      },
+      "Q0311_Q0411": {
+        "CZ": {
+          "fidelity": 0.976
+        }
+      },
+      "Q0312_Q0311": {
+        "CZ": {
+          "fidelity": 0.973
+        }
+      },
+      "Q0312_Q0313": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0313_Q0213": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0313_Q0312": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0401_Q0402": {
+        "CZ": {
+          "fidelity": 0.958
+        }
+      },
+      "Q0401_Q0501": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0402_Q0401": {
+        "CZ": {
+          "fidelity": 0.958
+        }
+      },
+      "Q0402_Q0403": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0403_Q0303": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0403_Q0402": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0403_Q0404": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0404_Q0403": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0404_Q0405": {
+        "CZ": {
+          "fidelity": 0.983
+        }
+      },
+      "Q0405_Q0404": {
+        "CZ": {
+          "fidelity": 0.983
+        }
+      },
+      "Q0405_Q0406": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q0405_Q0505": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0406_Q0405": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q0407_Q0307": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0407_Q0408": {
+        "CZ": {
+          "fidelity": 0.97
+        }
+      },
+      "Q0408_Q0407": {
+        "CZ": {
+          "fidelity": 0.97
+        }
+      },
+      "Q0408_Q0409": {
+        "CZ": {
+          "fidelity": 0.952
+        }
+      },
+      "Q0409_Q0408": {
+        "CZ": {
+          "fidelity": 0.952
+        }
+      },
+      "Q0409_Q0410": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0409_Q0509": {
+        "CZ": {
+          "fidelity": 0.976
+        }
+      },
+      "Q0410_Q0409": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0410_Q0411": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0411_Q0311": {
+        "CZ": {
+          "fidelity": 0.976
+        }
+      },
+      "Q0411_Q0410": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0411_Q0412": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0412_Q0411": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0412_Q0413": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0413_Q0412": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0413_Q0513": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0501_Q0401": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0501_Q0502": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0502_Q0501": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0504_Q0505": {
+        "CZ": {
+          "fidelity": 0.972
+        }
+      },
+      "Q0505_Q0405": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0505_Q0504": {
+        "CZ": {
+          "fidelity": 0.972
+        }
+      },
+      "Q0505_Q0506": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0506_Q0505": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0506_Q0507": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0507_Q0506": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0507_Q0508": {
+        "CZ": {
+          "fidelity": 0.976
+        }
+      },
+      "Q0507_Q0607": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0508_Q0507": {
+        "CZ": {
+          "fidelity": 0.976
+        }
+      },
+      "Q0508_Q0509": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0509_Q0409": {
+        "CZ": {
+          "fidelity": 0.976
+        }
+      },
+      "Q0509_Q0508": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0509_Q0510": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0510_Q0509": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0510_Q0511": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0511_Q0510": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0511_Q0512": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0511_Q0611": {
+        "CZ": {
+          "fidelity": 0.979
+        }
+      },
+      "Q0512_Q0511": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0512_Q0513": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0513_Q0413": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0513_Q0512": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0602_Q0603": {
+        "CZ": {
+          "fidelity": 0.979
+        }
+      },
+      "Q0603_Q0602": {
+        "CZ": {
+          "fidelity": 0.979
+        }
+      },
+      "Q0603_Q0604": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0604_Q0603": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0604_Q0605": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0605_Q0604": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0605_Q0606": {
+        "CZ": {
+          "fidelity": 0.983
+        }
+      },
+      "Q0605_Q0705": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0606_Q0605": {
+        "CZ": {
+          "fidelity": 0.983
+        }
+      },
+      "Q0606_Q0607": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0607_Q0507": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0607_Q0606": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0610_Q0611": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0611_Q0511": {
+        "CZ": {
+          "fidelity": 0.979
+        }
+      },
+      "Q0611_Q0610": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0611_Q0612": {
+        "CZ": {
+          "fidelity": 0.91
+        }
+      },
+      "Q0612_Q0611": {
+        "CZ": {
+          "fidelity": 0.91
+        }
+      },
+      "Q0612_Q0613": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0613_Q0612": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0705_Q0605": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0705_Q0706": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0706_Q0705": {
+        "CZ": {
+          "fidelity": 0.987
+        }
+      },
+      "Q0706_Q0707": {
+        "CZ": {
+          "fidelity": 0.95
+        }
+      },
+      "Q0707_Q0706": {
+        "CZ": {
+          "fidelity": 0.95
+        }
+      },
+      "Q0707_Q0807": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0708_Q0709": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0709_Q0708": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0709_Q0710": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0710_Q0709": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0710_Q0711": {
+        "CZ": {
+          "fidelity": 0.971
+        }
+      },
+      "Q0711_Q0710": {
+        "CZ": {
+          "fidelity": 0.971
+        }
+      },
+      "Q0711_Q0712": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0711_Q0811": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0712_Q0711": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0801_Q0901": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0804_Q0805": {
+        "CZ": {
+          "fidelity": 0.967
+        }
+      },
+      "Q0805_Q0804": {
+        "CZ": {
+          "fidelity": 0.967
+        }
+      },
+      "Q0805_Q0806": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0805_Q0905": {
+        "CZ": {
+          "fidelity": 0.986
+        }
+      },
+      "Q0806_Q0805": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0806_Q0807": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0807_Q0707": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0807_Q0806": {
+        "CZ": {
+          "fidelity": 0.982
+        }
+      },
+      "Q0809_Q0810": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0809_Q0909": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0810_Q0809": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0810_Q0811": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0811_Q0711": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0811_Q0810": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0811_Q0812": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0812_Q0811": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0901_Q0801": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q0901_Q0902": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0902_Q0901": {
+        "CZ": {
+          "fidelity": 0.98
+        }
+      },
+      "Q0902_Q0903": {
+        "CZ": {
+          "fidelity": 0.968
+        }
+      },
+      "Q0903_Q0902": {
+        "CZ": {
+          "fidelity": 0.968
+        }
+      },
+      "Q0903_Q0904": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0903_Q1003": {
+        "CZ": {
+          "fidelity": 0.983
+        }
+      },
+      "Q0904_Q0903": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0904_Q0905": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0905_Q0805": {
+        "CZ": {
+          "fidelity": 0.986
+        }
+      },
+      "Q0905_Q0904": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0905_Q0906": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0906_Q0905": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q0906_Q0907": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0907_Q0906": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0907_Q0908": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0907_Q1007": {
+        "CZ": {
+          "fidelity": 0.995
+        }
+      },
+      "Q0908_Q0907": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0908_Q0909": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q0909_Q0809": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0909_Q0908": {
+        "CZ": {
+          "fidelity": 0.984
+        }
+      },
+      "Q1001_Q1002": {
+        "CZ": {
+          "fidelity": 0.9918
+        }
+      },
+      "Q1002_Q1001": {
+        "CZ": {
+          "fidelity": 0.9918
+        }
+      },
+      "Q1002_Q1003": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q1003_Q0903": {
+        "CZ": {
+          "fidelity": 0.983
+        }
+      },
+      "Q1003_Q1002": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q1003_Q1004": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q1004_Q1003": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q1004_Q1005": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q1005_Q1004": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q1007_Q0907": {
+        "CZ": {
+          "fidelity": 0.995
+        }
+      },
+      "Q1007_Q1008": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q1008_Q1007": {
+        "CZ": {
+          "fidelity": 0.981
+        }
+      },
+      "Q1008_Q1009": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q1009_Q1008": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q1009_Q1010": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q1010_Q1009": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q1010_Q1011": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      },
+      "Q1011_Q1010": {
+        "CZ": {
+          "fidelity": 0.985
+        }
+      }
+    }
+  }
+}

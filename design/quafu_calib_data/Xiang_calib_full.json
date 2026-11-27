@@ -1,0 +1,1414 @@
+{
+  "mapping": {
+    "0": "Q0101",
+    "1": "Q0102",
+    "2": "Q0103",
+    "3": "Q0104",
+    "4": "Q0105",
+    "5": "Q0106",
+    "6": "Q0107",
+    "7": "Q0201",
+    "8": "Q0202",
+    "9": "Q0203",
+    "10": "Q0204",
+    "11": "Q0205",
+    "12": "Q0206",
+    "13": "Q0207",
+    "14": "Q0301",
+    "15": "Q0302",
+    "16": "Q0303",
+    "17": "Q0304",
+    "18": "Q0305",
+    "19": "Q0306",
+    "20": "Q0307",
+    "21": "Q0401",
+    "22": "Q0402",
+    "23": "Q0403",
+    "24": "Q0404",
+    "25": "Q0405",
+    "26": "Q0406",
+    "27": "Q0407",
+    "28": "Q0501",
+    "29": "Q0502",
+    "30": "Q0503",
+    "31": "Q0504",
+    "32": "Q0505",
+    "33": "Q0506",
+    "34": "Q0507"
+  },
+  "topology_diagram": "Figure(1400x1400)",
+  "full_info": {
+    "all_qubits_info": {
+      "Q0101": {
+        "T1": 48.93,
+        "T2echo": 50.89,
+        "T2star": 15.43,
+        "anharmonicity": -0.17,
+        "qubit_frequency": 4.532,
+        "readout_frequency": 7.188,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9994
+      },
+      "Q0102": {
+        "T1": 68.88,
+        "T2echo": 44.97,
+        "T2star": 29.73,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 4.221,
+        "readout_frequency": 6.939,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0103": {
+        "T1": 86.87,
+        "T2echo": 55.63,
+        "T2star": 50.46,
+        "anharmonicity": -0.194,
+        "qubit_frequency": 4.37,
+        "readout_frequency": 7.199,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0104": {
+        "T1": 64.55,
+        "T2echo": 51.77,
+        "T2star": 35.75,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.143,
+        "readout_frequency": 6.948,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9984
+      },
+      "Q0105": {
+        "T1": 88.71,
+        "T2echo": 13.4,
+        "T2star": 3.05,
+        "anharmonicity": -0.17,
+        "qubit_frequency": 4.27,
+        "readout_frequency": 7.209,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9991
+      },
+      "Q0106": {
+        "T1": 72.03,
+        "T2echo": 49.96,
+        "T2star": 11.24,
+        "anharmonicity": -0.18,
+        "qubit_frequency": 4.183,
+        "readout_frequency": 6.957,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0107": {
+        "T1": 56.93,
+        "T2echo": 53.99,
+        "T2star": 45.12,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 3.861,
+        "readout_frequency": 7.136,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9996
+      },
+      "Q0201": {
+        "T1": 64.11,
+        "T2echo": 46.24,
+        "T2star": 34.08,
+        "anharmonicity": -0.168,
+        "qubit_frequency": 4.462,
+        "readout_frequency": 6.837,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9974
+      },
+      "Q0202": {
+        "T1": 73.57,
+        "T2echo": 68.38,
+        "T2star": 34.03,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 4.239,
+        "readout_frequency": 7.23,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9996
+      },
+      "Q0203": {
+        "T1": 88.77,
+        "T2echo": 59.39,
+        "T2star": 41.91,
+        "anharmonicity": -0.192,
+        "qubit_frequency": 4.123,
+        "readout_frequency": 6.97,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0204": {
+        "T1": 82.58,
+        "T2echo": 52.64,
+        "T2star": 45.16,
+        "anharmonicity": -0.186,
+        "qubit_frequency": 4.245,
+        "readout_frequency": 7.241,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0205": {
+        "T1": 87.91,
+        "T2echo": 54.18,
+        "T2star": 50.11,
+        "anharmonicity": -0.186,
+        "qubit_frequency": 3.967,
+        "readout_frequency": 6.99,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9989
+      },
+      "Q0206": {
+        "T1": 80.09,
+        "T2echo": 58.21,
+        "T2star": 50.06,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 4.094,
+        "readout_frequency": 7.252,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9885
+      },
+      "Q0207": {
+        "T1": 53.17,
+        "T2echo": 1.45,
+        "T2star": 1.78,
+        "anharmonicity": -0.18,
+        "qubit_frequency": 3.989,
+        "readout_frequency": 6.869,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9998
+      },
+      "Q0301": {
+        "T1": 77.48,
+        "T2echo": 29.23,
+        "T2star": 14.23,
+        "anharmonicity": -0.18,
+        "qubit_frequency": 4.31,
+        "readout_frequency": 7.093,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9997
+      },
+      "Q0302": {
+        "T1": 62.96,
+        "T2echo": 49.09,
+        "T2star": 43.38,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 3.942,
+        "readout_frequency": 6.923,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9983
+      },
+      "Q0303": {
+        "T1": 71.45,
+        "T2echo": 24.17,
+        "T2star": 21.81,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.447,
+        "readout_frequency": 7.181,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9985
+      },
+      "Q0304": {
+        "T1": 42.49,
+        "T2echo": 23.0,
+        "T2star": 20.18,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.692,
+        "readout_frequency": 6.787,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9979
+      },
+      "Q0305": {
+        "T1": 31.83,
+        "T2echo": 13.56,
+        "T2star": 11.09,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.807,
+        "readout_frequency": 7.047,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0306": {
+        "T1": 77.37,
+        "T2echo": 1.3,
+        "T2star": 0.94,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.529,
+        "readout_frequency": 6.868,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0307": {
+        "T1": 101.3,
+        "T2echo": 30.21,
+        "T2star": 26.32,
+        "anharmonicity": -0.164,
+        "qubit_frequency": 4.674,
+        "readout_frequency": 7.126,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9986
+      },
+      "Q0401": {
+        "T1": 27.73,
+        "T2echo": 19.98,
+        "T2star": 4.0,
+        "anharmonicity": -0.196,
+        "qubit_frequency": 3.853,
+        "readout_frequency": 6.779,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0402": {
+        "T1": 63.83,
+        "T2echo": 50.52,
+        "T2star": 23.54,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 4.221,
+        "readout_frequency": 7.029,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0403": {
+        "T1": 77.8,
+        "T2echo": 51.01,
+        "T2star": 47.62,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 3.97,
+        "readout_frequency": 6.77,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0404": {
+        "T1": 84.53,
+        "T2echo": 63.56,
+        "T2star": 42.99,
+        "anharmonicity": -0.174,
+        "qubit_frequency": 4.286,
+        "readout_frequency": 7.024,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9988
+      },
+      "Q0405": {
+        "T1": 101.52,
+        "T2echo": 58.43,
+        "T2star": 4.5,
+        "anharmonicity": -0.166,
+        "qubit_frequency": 4.174,
+        "readout_frequency": 6.762,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.998
+      },
+      "Q0406": {
+        "T1": 28.16,
+        "T2echo": 21.95,
+        "T2star": 14.45,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.049,
+        "readout_frequency": 7.008,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9991
+      },
+      "Q0407": {
+        "T1": 50.8,
+        "T2echo": 43.57,
+        "T2star": 13.61,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.415,
+        "readout_frequency": 6.751,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9994
+      },
+      "Q0501": {
+        "T1": 69.56,
+        "T2echo": 55.97,
+        "T2star": 34.75,
+        "anharmonicity": -0.204,
+        "qubit_frequency": 4.199,
+        "readout_frequency": 7.168,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0502": {
+        "T1": 70.11,
+        "T2echo": 1.42,
+        "T2star": 1.5,
+        "anharmonicity": -0.184,
+        "qubit_frequency": 4.094,
+        "readout_frequency": 6.911,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9992
+      },
+      "Q0503": {
+        "T1": 88.8,
+        "T2echo": 51.71,
+        "T2star": 15.51,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 4.342,
+        "readout_frequency": 7.076,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0504": {
+        "T1": 65.61,
+        "T2echo": 49.18,
+        "T2star": 29.26,
+        "anharmonicity": -0.158,
+        "qubit_frequency": 4.251,
+        "readout_frequency": 6.9,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9978
+      },
+      "Q0505": {
+        "T1": 71.38,
+        "T2echo": 52.05,
+        "T2star": 47.03,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.51,
+        "readout_frequency": 7.068,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9991
+      },
+      "Q0506": {
+        "T1": 61.38,
+        "T2echo": 24.71,
+        "T2star": 16.71,
+        "anharmonicity": -0.174,
+        "qubit_frequency": 4.308,
+        "readout_frequency": 6.89,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0507": {
+        "T1": 55.62,
+        "T2echo": 55.22,
+        "T2star": 26.81,
+        "anharmonicity": -0.176,
+        "qubit_frequency": 4.573,
+        "readout_frequency": 7.056,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9992
+      }
+    },
+    "all_topological_structure": {
+      "Q0101_Q0102": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0102_Q0103": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0103_Q0104": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0104_Q0105": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0105_Q0106": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0106_Q0107": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0107_Q0207": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0201_Q0301": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0202_Q0201": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0203_Q0202": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0204_Q0203": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0205_Q0204": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0206_Q0205": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0207_Q0206": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0301_Q0302": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0302_Q0303": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0303_Q0304": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0304_Q0305": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0305_Q0306": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0306_Q0307": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0307_Q0407": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0401_Q0501": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0402_Q0401": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0403_Q0402": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0404_Q0403": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0405_Q0404": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0406_Q0405": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0407_Q0406": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0501_Q0502": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0502_Q0503": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0503_Q0504": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0504_Q0505": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0505_Q0506": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0506_Q0507": {
+        "CZ": {
+          "fidelity": 0
+        }
+      },
+      "Q0507_Q0607": {
+        "CZ": {
+          "fidelity": 0
+        }
+      }
+    },
+    "basis_gates": "['cz', 'rx', 'ry', 'rz', 'h']",
+    "calibration_id": 336,
+    "calibration_time": "2024-04-13 14:54:22",
+    "coupler": {
+      "Q0101_Q0102": {
+        "site": 0
+      },
+      "Q0102_Q0103": {
+        "site": 1
+      },
+      "Q0103_Q0104": {
+        "site": 2
+      },
+      "Q0104_Q0105": {
+        "site": 3
+      },
+      "Q0105_Q0106": {
+        "site": 4
+      },
+      "Q0106_Q0107": {
+        "site": 5
+      },
+      "Q0107_Q0207": {
+        "site": 6
+      },
+      "Q0201_Q0301": {
+        "site": 13
+      },
+      "Q0202_Q0201": {
+        "site": 12
+      },
+      "Q0203_Q0202": {
+        "site": 11
+      },
+      "Q0204_Q0203": {
+        "site": 10
+      },
+      "Q0205_Q0204": {
+        "site": 9
+      },
+      "Q0206_Q0205": {
+        "site": 8
+      },
+      "Q0207_Q0206": {
+        "site": 7
+      },
+      "Q0301_Q0302": {
+        "site": 14
+      },
+      "Q0302_Q0303": {
+        "site": 15
+      },
+      "Q0303_Q0304": {
+        "site": 16
+      },
+      "Q0304_Q0305": {
+        "site": 17
+      },
+      "Q0305_Q0306": {
+        "site": 18
+      },
+      "Q0306_Q0307": {
+        "site": 19
+      },
+      "Q0307_Q0407": {
+        "site": 20
+      },
+      "Q0401_Q0501": {
+        "site": 27
+      },
+      "Q0402_Q0401": {
+        "site": 26
+      },
+      "Q0403_Q0402": {
+        "site": 25
+      },
+      "Q0404_Q0403": {
+        "site": 24
+      },
+      "Q0405_Q0404": {
+        "site": 23
+      },
+      "Q0406_Q0405": {
+        "site": 22
+      },
+      "Q0407_Q0406": {
+        "site": 21
+      },
+      "Q0501_Q0502": {
+        "site": 28
+      },
+      "Q0502_Q0503": {
+        "site": 29
+      },
+      "Q0503_Q0504": {
+        "site": 30
+      },
+      "Q0504_Q0505": {
+        "site": 31
+      },
+      "Q0505_Q0506": {
+        "site": 32
+      },
+      "Q0506_Q0507": {
+        "site": 33
+      },
+      "Q0507_Q0607": {
+        "site": 34
+      }
+    },
+    "int_to_qubit": {
+      "0": "Q0101",
+      "1": "Q0102",
+      "2": "Q0103",
+      "3": "Q0104",
+      "4": "Q0105",
+      "5": "Q0106",
+      "6": "Q0107",
+      "7": "Q0201",
+      "8": "Q0202",
+      "9": "Q0203",
+      "10": "Q0204",
+      "11": "Q0205",
+      "12": "Q0206",
+      "13": "Q0207",
+      "14": "Q0301",
+      "15": "Q0302",
+      "16": "Q0303",
+      "17": "Q0304",
+      "18": "Q0305",
+      "19": "Q0306",
+      "20": "Q0307",
+      "21": "Q0401",
+      "22": "Q0402",
+      "23": "Q0403",
+      "24": "Q0404",
+      "25": "Q0405",
+      "26": "Q0406",
+      "27": "Q0407",
+      "28": "Q0501",
+      "29": "Q0502",
+      "30": "Q0503",
+      "31": "Q0504",
+      "32": "Q0505",
+      "33": "Q0506",
+      "34": "Q0507"
+    },
+    "priority_qubits": null,
+    "qubits_info": {
+      "Q0101": {
+        "T1": 48.93,
+        "T2echo": 50.89,
+        "T2star": 15.43,
+        "anharmonicity": -0.17,
+        "qubit_frequency": 4.532,
+        "readout_frequency": 7.188,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9994
+      },
+      "Q0102": {
+        "T1": 68.88,
+        "T2echo": 44.97,
+        "T2star": 29.73,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 4.221,
+        "readout_frequency": 6.939,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0103": {
+        "T1": 86.87,
+        "T2echo": 55.63,
+        "T2star": 50.46,
+        "anharmonicity": -0.194,
+        "qubit_frequency": 4.37,
+        "readout_frequency": 7.199,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0104": {
+        "T1": 64.55,
+        "T2echo": 51.77,
+        "T2star": 35.75,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.143,
+        "readout_frequency": 6.948,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9984
+      },
+      "Q0105": {
+        "T1": 88.71,
+        "T2echo": 13.4,
+        "T2star": 3.05,
+        "anharmonicity": -0.17,
+        "qubit_frequency": 4.27,
+        "readout_frequency": 7.209,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9991
+      },
+      "Q0106": {
+        "T1": 72.03,
+        "T2echo": 49.96,
+        "T2star": 11.24,
+        "anharmonicity": -0.18,
+        "qubit_frequency": 4.183,
+        "readout_frequency": 6.957,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0107": {
+        "T1": 56.93,
+        "T2echo": 53.99,
+        "T2star": 45.12,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 3.861,
+        "readout_frequency": 7.136,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9996
+      },
+      "Q0201": {
+        "T1": 64.11,
+        "T2echo": 46.24,
+        "T2star": 34.08,
+        "anharmonicity": -0.168,
+        "qubit_frequency": 4.462,
+        "readout_frequency": 6.837,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9974
+      },
+      "Q0202": {
+        "T1": 73.57,
+        "T2echo": 68.38,
+        "T2star": 34.03,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 4.239,
+        "readout_frequency": 7.23,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9996
+      },
+      "Q0203": {
+        "T1": 88.77,
+        "T2echo": 59.39,
+        "T2star": 41.91,
+        "anharmonicity": -0.192,
+        "qubit_frequency": 4.123,
+        "readout_frequency": 6.97,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0204": {
+        "T1": 82.58,
+        "T2echo": 52.64,
+        "T2star": 45.16,
+        "anharmonicity": -0.186,
+        "qubit_frequency": 4.245,
+        "readout_frequency": 7.241,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0205": {
+        "T1": 87.91,
+        "T2echo": 54.18,
+        "T2star": 50.11,
+        "anharmonicity": -0.186,
+        "qubit_frequency": 3.967,
+        "readout_frequency": 6.99,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9989
+      },
+      "Q0206": {
+        "T1": 80.09,
+        "T2echo": 58.21,
+        "T2star": 50.06,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 4.094,
+        "readout_frequency": 7.252,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9885
+      },
+      "Q0207": {
+        "T1": 53.17,
+        "T2echo": 1.45,
+        "T2star": 1.78,
+        "anharmonicity": -0.18,
+        "qubit_frequency": 3.989,
+        "readout_frequency": 6.869,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9998
+      },
+      "Q0301": {
+        "T1": 77.48,
+        "T2echo": 29.23,
+        "T2star": 14.23,
+        "anharmonicity": -0.18,
+        "qubit_frequency": 4.31,
+        "readout_frequency": 7.093,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9997
+      },
+      "Q0302": {
+        "T1": 62.96,
+        "T2echo": 49.09,
+        "T2star": 43.38,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 3.942,
+        "readout_frequency": 6.923,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9983
+      },
+      "Q0303": {
+        "T1": 71.45,
+        "T2echo": 24.17,
+        "T2star": 21.81,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.447,
+        "readout_frequency": 7.181,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9985
+      },
+      "Q0304": {
+        "T1": 42.49,
+        "T2echo": 23.0,
+        "T2star": 20.18,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.692,
+        "readout_frequency": 6.787,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9979
+      },
+      "Q0305": {
+        "T1": 31.83,
+        "T2echo": 13.56,
+        "T2star": 11.09,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.807,
+        "readout_frequency": 7.047,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0306": {
+        "T1": 77.37,
+        "T2echo": 1.3,
+        "T2star": 0.94,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.529,
+        "readout_frequency": 6.868,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0307": {
+        "T1": 101.3,
+        "T2echo": 30.21,
+        "T2star": 26.32,
+        "anharmonicity": -0.164,
+        "qubit_frequency": 4.674,
+        "readout_frequency": 7.126,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9986
+      },
+      "Q0401": {
+        "T1": 27.73,
+        "T2echo": 19.98,
+        "T2star": 4.0,
+        "anharmonicity": -0.196,
+        "qubit_frequency": 3.853,
+        "readout_frequency": 6.779,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0402": {
+        "T1": 63.83,
+        "T2echo": 50.52,
+        "T2star": 23.54,
+        "anharmonicity": -0.2,
+        "qubit_frequency": 4.221,
+        "readout_frequency": 7.029,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0403": {
+        "T1": 77.8,
+        "T2echo": 51.01,
+        "T2star": 47.62,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 3.97,
+        "readout_frequency": 6.77,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0404": {
+        "T1": 84.53,
+        "T2echo": 63.56,
+        "T2star": 42.99,
+        "anharmonicity": -0.174,
+        "qubit_frequency": 4.286,
+        "readout_frequency": 7.024,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9988
+      },
+      "Q0405": {
+        "T1": 101.52,
+        "T2echo": 58.43,
+        "T2star": 4.5,
+        "anharmonicity": -0.166,
+        "qubit_frequency": 4.174,
+        "readout_frequency": 6.762,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.998
+      },
+      "Q0406": {
+        "T1": 28.16,
+        "T2echo": 21.95,
+        "T2star": 14.45,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.049,
+        "readout_frequency": 7.008,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9991
+      },
+      "Q0407": {
+        "T1": 50.8,
+        "T2echo": 43.57,
+        "T2star": 13.61,
+        "anharmonicity": -0.172,
+        "qubit_frequency": 4.415,
+        "readout_frequency": 6.751,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9994
+      },
+      "Q0501": {
+        "T1": 69.56,
+        "T2echo": 55.97,
+        "T2star": 34.75,
+        "anharmonicity": -0.204,
+        "qubit_frequency": 4.199,
+        "readout_frequency": 7.168,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9995
+      },
+      "Q0502": {
+        "T1": 70.11,
+        "T2echo": 1.42,
+        "T2star": 1.5,
+        "anharmonicity": -0.184,
+        "qubit_frequency": 4.094,
+        "readout_frequency": 6.911,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9992
+      },
+      "Q0503": {
+        "T1": 88.8,
+        "T2echo": 51.71,
+        "T2star": 15.51,
+        "anharmonicity": -0.188,
+        "qubit_frequency": 4.342,
+        "readout_frequency": 7.076,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.999
+      },
+      "Q0504": {
+        "T1": 65.61,
+        "T2echo": 49.18,
+        "T2star": 29.26,
+        "anharmonicity": -0.158,
+        "qubit_frequency": 4.251,
+        "readout_frequency": 6.9,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9978
+      },
+      "Q0505": {
+        "T1": 71.38,
+        "T2echo": 52.05,
+        "T2star": 47.03,
+        "anharmonicity": -0.182,
+        "qubit_frequency": 4.51,
+        "readout_frequency": 7.068,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9991
+      },
+      "Q0506": {
+        "T1": 61.38,
+        "T2echo": 24.71,
+        "T2star": 16.71,
+        "anharmonicity": -0.174,
+        "qubit_frequency": 4.308,
+        "readout_frequency": 6.89,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9993
+      },
+      "Q0507": {
+        "T1": 55.62,
+        "T2echo": 55.22,
+        "T2star": 26.81,
+        "anharmonicity": -0.176,
+        "qubit_frequency": 4.573,
+        "readout_frequency": 7.056,
+        "single_qubit_gate_duration": 54.0,
+        "single_qubit_gate_fidelity": 0.9992
+      }
+    },
+    "system_id": 11,
+    "topological_structure": {
+      "Q0101_Q0102": {
+        "CZ": {
+          "fidelity": 0.998
+        }
+      },
+      "Q0102_Q0101": {
+        "CZ": {
+          "fidelity": 0.998
+        }
+      },
+      "Q0102_Q0103": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0103_Q0102": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0103_Q0104": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q0104_Q0103": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q0104_Q0105": {
+        "CZ": {
+          "fidelity": 0.998
+        }
+      },
+      "Q0105_Q0104": {
+        "CZ": {
+          "fidelity": 0.998
+        }
+      },
+      "Q0105_Q0106": {
+        "CZ": {
+          "fidelity": 0.997
+        }
+      },
+      "Q0106_Q0105": {
+        "CZ": {
+          "fidelity": 0.997
+        }
+      },
+      "Q0106_Q0107": {
+        "CZ": {
+          "fidelity": 0.901
+        }
+      },
+      "Q0107_Q0106": {
+        "CZ": {
+          "fidelity": 0.901
+        }
+      },
+      "Q0107_Q0207": {
+        "CZ": {
+          "fidelity": 0.986
+        }
+      },
+      "Q0201_Q0202": {
+        "CZ": {
+          "fidelity": 0.998
+        }
+      },
+      "Q0201_Q0301": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0202_Q0201": {
+        "CZ": {
+          "fidelity": 0.998
+        }
+      },
+      "Q0202_Q0203": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0203_Q0202": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0203_Q0204": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q0204_Q0203": {
+        "CZ": {
+          "fidelity": 0.99
+        }
+      },
+      "Q0204_Q0205": {
+        "CZ": {
+          "fidelity": 0.948
+        }
+      },
+      "Q0205_Q0204": {
+        "CZ": {
+          "fidelity": 0.948
+        }
+      },
+      "Q0205_Q0206": {
+        "CZ": {
+          "fidelity": 0.975
+        }
+      },
+      "Q0206_Q0205": {
+        "CZ": {
+          "fidelity": 0.975
+        }
+      },
+      "Q0206_Q0207": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q0207_Q0107": {
+        "CZ": {
+          "fidelity": 0.986
+        }
+      },
+      "Q0207_Q0206": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q0301_Q0201": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0301_Q0302": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q0302_Q0301": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q0302_Q0303": {
+        "CZ": {
+          "fidelity": 0.959
+        }
+      },
+      "Q0303_Q0302": {
+        "CZ": {
+          "fidelity": 0.959
+        }
+      },
+      "Q0303_Q0304": {
+        "CZ": {
+          "fidelity": 0.952
+        }
+      },
+      "Q0304_Q0303": {
+        "CZ": {
+          "fidelity": 0.952
+        }
+      },
+      "Q0304_Q0305": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0305_Q0304": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0305_Q0306": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0306_Q0305": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0306_Q0307": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0307_Q0306": {
+        "CZ": {
+          "fidelity": 0.989
+        }
+      },
+      "Q0307_Q0407": {
+        "CZ": {
+          "fidelity": 0.997
+        }
+      },
+      "Q0401_Q0402": {
+        "CZ": {
+          "fidelity": 0.977
+        }
+      },
+      "Q0401_Q0501": {
+        "CZ": {
+          "fidelity": 0.972
+        }
+      },
+      "Q0402_Q0401": {
+        "CZ": {
+          "fidelity": 0.977
+        }
+      },
+      "Q0402_Q0403": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0403_Q0402": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0403_Q0404": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0404_Q0403": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0404_Q0405": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0405_Q0404": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0405_Q0406": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q0406_Q0405": {
+        "CZ": {
+          "fidelity": 0.978
+        }
+      },
+      "Q0406_Q0407": {
+        "CZ": {
+          "fidelity": 0.974
+        }
+      },
+      "Q0407_Q0307": {
+        "CZ": {
+          "fidelity": 0.997
+        }
+      },
+      "Q0407_Q0406": {
+        "CZ": {
+          "fidelity": 0.974
+        }
+      },
+      "Q0501_Q0401": {
+        "CZ": {
+          "fidelity": 0.972
+        }
+      },
+      "Q0501_Q0502": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0502_Q0501": {
+        "CZ": {
+          "fidelity": 0.993
+        }
+      },
+      "Q0502_Q0503": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0503_Q0502": {
+        "CZ": {
+          "fidelity": 0.991
+        }
+      },
+      "Q0503_Q0504": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0504_Q0503": {
+        "CZ": {
+          "fidelity": 0.988
+        }
+      },
+      "Q0504_Q0505": {
+        "CZ": {
+          "fidelity": 0.971
+        }
+      },
+      "Q0505_Q0504": {
+        "CZ": {
+          "fidelity": 0.971
+        }
+      },
+      "Q0505_Q0506": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0506_Q0505": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0506_Q0507": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      },
+      "Q0507_Q0506": {
+        "CZ": {
+          "fidelity": 0.992
+        }
+      }
+    }
+  }
+}

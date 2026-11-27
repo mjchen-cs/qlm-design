@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+experiment/data/*
+!experiment/data/README.md
+build/
+*.egg-info/

@@ -1,0 +1,142 @@
+{
+  "mapping": {
+    "0": "Q0101",
+    "1": "Q0102",
+    "2": "Q0103"
+  },
+  "topology_diagram": "Figure(1400x1400)",
+  "full_info": {
+    "all_qubits_info": {
+      "Q0101": {
+        "T1": 28.11873582109509,
+        "T2": 1.493925898818605,
+        "anharmonicity": 0.198,
+        "qubit_frequency": 4.3462499999999995,
+        "readout_fidelity_state0": 0.9694444444444444,
+        "readout_fidelity_state1": 0.8879111111111111,
+        "readout_frequency": 6.37956,
+        "single_qubit_gate_duration": 30.0,
+        "single_qubit_gate_fidelity": 0.998
+      },
+      "Q0102": {
+        "T1": 41.42844931166364,
+        "T2": 3.116332126127674,
+        "anharmonicity": 0.198,
+        "qubit_frequency": 4.449,
+        "readout_fidelity_state0": 0.9825333333333334,
+        "readout_fidelity_state1": 0.9128,
+        "readout_frequency": 6.3895,
+        "single_qubit_gate_duration": 30.0,
+        "single_qubit_gate_fidelity": 0.998
+      },
+      "Q0103": {
+        "T1": 40.837241583073144,
+        "T2": 5.153026625253094,
+        "anharmonicity": 0.195,
+        "qubit_frequency": 4.333,
+        "readout_fidelity_state0": 0.9361111111111112,
+        "readout_fidelity_state1": 0.8600666666666665,
+        "readout_frequency": 6.4088,
+        "single_qubit_gate_duration": 30.0,
+        "single_qubit_gate_fidelity": 0.998
+      }
+    },
+    "all_topological_structure": {
+      "Q0101_Q0102": {
+        "CZ": {
+          "fidelity": 0.999
+        }
+      },
+      "Q0102_Q0101": {
+        "CZ": {
+          "fidelity": 0.999
+        }
+      },
+      "Q0102_Q0103": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0103_Q0102": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      }
+    },
+    "basis_gates": "['cz','rx','ry','rz','h','x','y']",
+    "calibration_id": 608,
+    "calibration_time": "2025-09-10 12:14:54",
+    "coupler": {
+      "Q0101_Q0102": {
+        "site": "0"
+      },
+      "Q0102_Q0103": {
+        "site": "1"
+      }
+    },
+    "int_to_qubit": {
+      "0": "Q0101",
+      "1": "Q0102",
+      "2": "Q0103"
+    },
+    "priority_qubits": null,
+    "qubits_info": {
+      "Q0101": {
+        "T1": 28.11873582109509,
+        "T2": 1.493925898818605,
+        "anharmonicity": 0.198,
+        "qubit_frequency": 4.3462499999999995,
+        "readout_fidelity_state0": 0.9694444444444444,
+        "readout_fidelity_state1": 0.8879111111111111,
+        "readout_frequency": 6.37956,
+        "single_qubit_gate_duration": 30.0,
+        "single_qubit_gate_fidelity": 0.998
+      },
+      "Q0102": {
+        "T1": 41.42844931166364,
+        "T2": 3.116332126127674,
+        "anharmonicity": 0.198,
+        "qubit_frequency": 4.449,
+        "readout_fidelity_state0": 0.9825333333333334,
+        "readout_fidelity_state1": 0.9128,
+        "readout_frequency": 6.3895,
+        "single_qubit_gate_duration": 30.0,
+        "single_qubit_gate_fidelity": 0.998
+      },
+      "Q0103": {
+        "T1": 40.837241583073144,
+        "T2": 5.153026625253094,
+        "anharmonicity": 0.195,
+        "qubit_frequency": 4.333,
+        "readout_fidelity_state0": 0.9361111111111112,
+        "readout_fidelity_state1": 0.8600666666666665,
+        "readout_frequency": 6.4088,
+        "single_qubit_gate_duration": 30.0,
+        "single_qubit_gate_fidelity": 0.998
+      }
+    },
+    "system_id": 15,
+    "topological_structure": {
+      "Q0101_Q0102": {
+        "CZ": {
+          "fidelity": 0.999
+        }
+      },
+      "Q0102_Q0101": {
+        "CZ": {
+          "fidelity": 0.999
+        }
+      },
+      "Q0102_Q0103": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      },
+      "Q0103_Q0102": {
+        "CZ": {
+          "fidelity": 0.994
+        }
+      }
+    }
+  }
+}

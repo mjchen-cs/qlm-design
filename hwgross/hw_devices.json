@@ -1,0 +1,34 @@
+{
+ "BB[[24,8]] plain": {
+  "Wukong180 (T2*)": 0.8751220703125,
+  "Quafu ScQ-P21": 0.8758544921875,
+  "Quafu Baihua": 0.9432373046875,
+  "ibm_kingston": 0.9649658203125,
+  "ibm_fez": 0.97998046875,
+  "Google rainbow": 1.0015869140625
+ },
+ "BB[[24,8]] + optimised layer": {
+  "Wukong180 (T2*)": 1.4967041015625,
+  "Quafu ScQ-P21": 1.4915771484375,
+  "Quafu Baihua": 1.131103515625,
+  "ibm_kingston": 1.055419921875,
+  "ibm_fez": 1.0164794921875,
+  "Google rainbow": 0.9974365234375
+ },
+ "random [[24,8]]": {
+  "Wukong180 (T2*)": 1.5794677734375,
+  "Quafu ScQ-P21": 1.57470703125,
+  "Quafu Baihua": 1.25,
+  "ibm_kingston": 1.18359375,
+  "ibm_fez": 1.1495361328125,
+  "Google rainbow": 1.134521484375
+ },
+ "limit": {
+  "Wukong180 (T2*)": 1.6476730600079987,
+  "Quafu ScQ-P21": 1.6415543289624324,
+  "Quafu Baihua": 1.2946858660098404,
+  "ibm_kingston": 1.233198899837647,
+  "ibm_fez": 1.2024520104766896,
+  "Google rainbow": 1.1894926803028674
+ }
+}
