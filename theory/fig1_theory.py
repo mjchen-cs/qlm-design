@@ -1,6 +1,3 @@
-import os as _os_cwd
-if __name__ == '__main__': _os_cwd.chdir(_os_cwd.path.dirname(_os_cwd.path.abspath(__file__)))  # run next to own data files
-import os as _os_repo; REPO = _os_repo.path.abspath(_os_repo.path.join(_os_repo.path.dirname(_os_repo.path.abspath(__file__)), '..'))  # repository root
 import json, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Rectangle
 from scipy.optimize import brentq
@@ -10,15 +7,15 @@ C = dict(code='#d6604d', bell='#7a7a7a', thr='#222222', q0='#2c7fb8', rep='#4daf
 fig = plt.figure(figsize=(7.2, 5.0)); gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.05], hspace=0.55, wspace=0.42)
 # (a) protocol schematic
 a = fig.add_subplot(gs[0, 0]); a.axis('off'); a.set_xlim(0, 10); a.set_ylim(0, 6)
-def box(x, y, w, h, txt, fc):
-    a.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.02,rounding_size=0.15', fc=fc, ec='#444', lw=0.8, zorder=3)); a.text(x + w / 2, y + h / 2, '', zorder=4); a.text(x + w / 2, y + h / 2, txt, ha='center', va='center', fontsize=7, zorder=5)
+def box(x, y, w, h, txt, fc, fs=7):
+    a.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.02,rounding_size=0.15', fc=fc, ec='#444', lw=0.8, zorder=3)); a.text(x + w / 2, y + h / 2, '', zorder=4); a.text(x + w / 2, y + h / 2, txt, ha='center', va='center', fontsize=fs, zorder=5)
 a.plot([0.4, 9.6], [5.0, 5.0], color='#444', lw=1)                       # system line
 for y in (1.0, 1.7, 2.4, 3.1): a.plot([0.4, 9.6], [y, y], color='#444', lw=1)   # memory lines
 a.text(0.2, 5.0, 'system', ha='right', va='center', fontsize=6.5); a.text(0.2, 2.05, 'memory\n$[[m,k]]$', ha='right', va='center', fontsize=6.5)
-box(0.9, 0.7, 1.4, 4.6, 'Bell\n+\nencode', '#eeeeee'); box(4.0, 4.55, 1.8, 0.9, r'$\Lambda_P$', '#fde0c5')
+box(0.5, 0.7, 2.0, 4.6, 'Bell\n+\nencode', '#eeeeee', fs=6.2); box(4.0, 4.55, 1.8, 0.9, r'$\Lambda_P$', '#fde0c5')
 for y in (1.0, 1.7, 2.4, 3.1): box(4.4, y - 0.27, 1.0, 0.54, r'$\mathcal{N}_{\lambda}$', '#d1e5f0')
-box(7.2, 0.7, 1.5, 4.6, 'decode\n+\nmeasure', '#eeeeee')
-a.text(5.0, 3.75, 'memory noise, every qubit', ha='center', fontsize=6, color='#2c7fb8')
+box(7.4, 0.7, 2.0, 4.6, 'decode\n+\nmeasure', '#eeeeee', fs=6.2)
+a.text(4.9, 3.97, 'memory noise,\nevery qubit', ha='center', va='center', fontsize=5.6, color='#2c7fb8', linespacing=1.0)
 a.text(5.0, -0.05, r'letter factors $G_\sigma=\sum_s A_s^2/q_s$;  $\mu=e^{\mathbb{E}\ln G/k}$;  growing advantage iff $\mu>1/2$', ha='center', fontsize=6.3)
 a.text(9.65, 5.0, ' $s$, Bell\n parity', va='center', fontsize=6)
 a.set_title('$\\mathbf{a}$  learning with a coded noisy memory', loc='left', fontsize=8)
@@ -51,8 +48,8 @@ c.plot(L, rep, '^-', color=C['rep'], ms=4, lw=0.9, label='best repetition code')
 c.plot([0.90, 0.95, 0.99], [0.669, 0.669, 0.673], 's-', color=C['css'], ms=3.5, lw=0.9, label='CSS surface $d=5$')
 c.plot([0.90, 0.95, 0.99], [0.527, 0.394, 0.273], 'D-', color=C['xz'], ms=3.5, lw=0.9, label='XZZX surface $d=5$')
 c.plot(L, r18, 'o-', color=C['code'], ms=4, lw=1.1, label='random codes ($r=18$)')
-c.set_xlim(1.002, 0.885); c.set_ylim(0, 1.06); c.set_xlabel(r'bias $\lambda_Z$ of memory noise $(t,t,\lambda_Z)$'); c.set_ylabel(r'learning threshold $t^*$ (lower is better)')
-c.legend(fontsize=5.6, frameon=False, loc='upper left', ncol=2, columnspacing=0.8)
+c.set_xlim(1.002, 0.885); c.set_ylim(0, 1.17); c.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0]); c.set_xlabel(r'bias $\lambda_Z$ of memory noise $(t,t,\lambda_Z)$'); c.set_ylabel(r'learning threshold $t^*$ (lower is better)')
+c.legend(fontsize=5.3, frameon=False, loc='upper left', ncol=2, columnspacing=0.8, labelspacing=0.25, borderaxespad=0.1, handlelength=1.6)
 c.set_title('$\\mathbf{c}$  biased noise: codes and the zero-capacity region', loc='left', fontsize=8)
 # (d) depolarizing: finite blocks approach the threshold
 d = fig.add_subplot(gs[1, 1]); m = [8, 12, 16, 20, 24, 28, 32, 36, 40]; eta = [0.6024, 0.5972, 0.5852, 0.5835, 0.5808, 0.5789, 0.5788, 0.5780, 0.5778]
@@ -63,5 +60,5 @@ d.axhline(3 ** -.5, color=C['thr'], lw=1.6); d.text(7, 3 ** -.5 + 0.0015, r'thre
 d.plot(m, eta, 'o-', color=C['code'], ms=4, lw=1.1, label='dense random blocks (exact, best rate)')
 d.set_xlabel('block length $m$'); d.set_ylabel(r'depolarizing threshold $\eta^*$'); d.set_ylim(0.57, 0.68); d.set_xlim(6, 42)
 d.legend(fontsize=6, frameon=False, loc='center right'); d.set_title('$\\mathbf{d}$  depolarizing memory: convergence with $m$', loc='left', fontsize=8)
-for ext in ('pdf', 'png'): fig.savefig(f'{REPO}/theory/fig1_theory.{ext}', dpi=300, bbox_inches='tight')
+for ext in ('pdf', 'png'): fig.savefig(f'/mnt/user-data/outputs/ncs_followup/fig1_theory.{ext}', dpi=300, bbox_inches='tight')
 print('r18', r18, 'rep', rep)
