@@ -1,7 +1,6 @@
-# Computational design of quantum learning memories beyond quantum capacity — code
 
-Code accompanying the manuscript *"Computational design of quantum learning memories beyond quantum capacity"*
-(submitted; double-blind review). It contains
+
+Code accompanying the manuscript. It contains
 
 * **`learnmem`** — a learning-memory calculator (`learnmem_pkg/`): exact letter factors of stabilizer-code memories
   via the stabilizer-group Walsh–Hadamard transform, variational lower bounds and genie upper bounds, Monte Carlo
